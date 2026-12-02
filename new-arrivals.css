@@ -1,0 +1,9 @@
+/* Styles for new-arrivals.html */
+@import url("style.css");
+
+/* Banner photo for this page */
+.page-banner {
+    background:
+        linear-gradient(90deg, rgba(52, 33, 63, 0.9), rgba(52, 33, 63, 0.3)),
+        url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1600") center / cover no-repeat;
+}
