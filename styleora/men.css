@@ -1,9 +1,0 @@
-/* Styles for men.html */
-@import url("style.css");
-
-/* Banner photo for this page */
-.page-banner {
-    background:
-        linear-gradient(90deg, rgba(52, 33, 63, 0.9), rgba(52, 33, 63, 0.3)),
-        url("https://images.unsplash.com/photo-1617137968427-85924c800a22?w=1600") center / cover no-repeat;
-}
